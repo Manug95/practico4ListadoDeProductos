@@ -52,6 +52,7 @@
     <string name="cargado_con_exito">Producto cargado con éxito</string>
     <string name="err_val_codigo_existente">El código ya existe</string>
     <string name="err_val_codigo_campo_vacio">El código no puede estar vacío</string>
+    <string name="err_val_codigo_no_es_numero">El código debe ser un número</string>
     <string name="err_val_codigo_no_positivo">El código debe ser positivo</string>
     <string name="err_val_precio_negativo">El precio no puede ser negativo</string>
     <string name="err_val_precio_no_es_numero">El precio debe ser un número</string>

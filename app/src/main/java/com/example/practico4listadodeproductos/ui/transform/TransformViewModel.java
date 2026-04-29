@@ -12,7 +12,6 @@ import com.example.practico4listadodeproductos.modelos.RepositorioProducto;
 
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.Comparator;
 
 public class TransformViewModel extends AndroidViewModel {
     private final RepositorioProducto repo;
@@ -25,7 +24,7 @@ public class TransformViewModel extends AndroidViewModel {
     }
 
     public void iniciarLista() {
-        ArrayList<Producto> lista = repo.listar();
+        ArrayList<Producto> lista = repo.getLista();
         Collections.sort(lista);
         mProductos.setValue(lista);
     }

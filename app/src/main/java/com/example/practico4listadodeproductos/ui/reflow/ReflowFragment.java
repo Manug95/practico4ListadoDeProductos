@@ -4,14 +4,12 @@ import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.Observer;
 import androidx.lifecycle.ViewModelProvider;
 
-import com.example.practico4listadodeproductos.R;
 import com.example.practico4listadodeproductos.databinding.FragmentReflowBinding;
 
 public class ReflowFragment extends Fragment {
@@ -25,27 +23,37 @@ public class ReflowFragment extends Fragment {
         binding = FragmentReflowBinding.inflate(inflater, container, false);
         viewModel = new ViewModelProvider(this).get(ReflowViewModel.class);
 
-        viewModel.getMutableMensajeExito().observe(getViewLifecycleOwner(), new Observer<String>() {
+        viewModel.getmMensajeExito().observe(getViewLifecycleOwner(), new Observer<String>() {
             @Override
             public void onChanged(String mensaje) {
                 binding.tvMensaje.setText(mensaje);
-                binding.tvMensaje.setTextColor(getResources().getColor(R.color.green, null));
                 vaciarCampos();
             }
         });
 
-        viewModel.getMutableMensajeError().observe(getViewLifecycleOwner(), new Observer<String>() {
+        viewModel.getmErrorCodigo().observe(getViewLifecycleOwner(), new Observer<String>() {
             @Override
             public void onChanged(String mensajeError) {
-                binding.tvMensaje.setText(mensajeError);
-                binding.tvMensaje.setTextColor(getResources().getColor(R.color.error_red, null));
+                binding.tvErrorCodigo.setText(mensajeError);
+            }
+        });
+        viewModel.getmErrorDescripcion().observe(getViewLifecycleOwner(), new Observer<String>() {
+            @Override
+            public void onChanged(String mensajeError) {
+                binding.tvErrorDescripcion.setText(mensajeError);
+            }
+        });
+        viewModel.getmErrorPrecio().observe(getViewLifecycleOwner(), new Observer<String>() {
+            @Override
+            public void onChanged(String mensajeError) {
+                binding.tvErrorPrecio.setText(mensajeError);
             }
         });
 
         binding.btnCargar.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
-                limpiarMensaje();
+                limpiarMensajes();
                 String codigo = binding.etCodigo.getText().toString();
                 String descripcion = binding.etDescripcion.getText().toString();
                 String precio = binding.etPrecio.getText().toString();
@@ -65,7 +73,7 @@ public class ReflowFragment extends Fragment {
     @Override
     public void onResume() {
         super.onResume();
-        limpiarMensaje();
+        limpiarMensajes();
     }
 
     private void vaciarCampos() {
@@ -74,7 +82,10 @@ public class ReflowFragment extends Fragment {
         binding.etPrecio.setText("");
     }
 
-    private void limpiarMensaje() {
+    private void limpiarMensajes() {
         binding.tvMensaje.setText("");
+        binding.tvErrorCodigo.setText("");
+        binding.tvErrorDescripcion.setText("");
+        binding.tvErrorPrecio.setText("");
     }
 }

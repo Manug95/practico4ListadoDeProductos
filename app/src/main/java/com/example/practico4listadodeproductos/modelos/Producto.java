@@ -1,5 +1,7 @@
 package com.example.practico4listadodeproductos.modelos;
 
+import static com.example.practico4listadodeproductos.modelos.ErrorValidacion.*;
+
 import androidx.annotation.Nullable;
 
 import java.io.Serializable;
@@ -66,18 +68,18 @@ public class Producto implements Serializable, Comparable<Producto> {
      */
     public static ErrorValidacion validarPrecio(String precio) {
         if (precio == null)
-            return ErrorValidacion.CAMPO_VACIO;
+            return CAMPO_VACIO;
         if (precio.isEmpty())
-            return ErrorValidacion.CAMPO_VACIO;
+            return CAMPO_VACIO;
 
         try {
             if (Double.parseDouble(precio) < 0)
-                return ErrorValidacion.VALOR_NEGATIVO;
+                return VALOR_NEGATIVO;
         } catch (NumberFormatException e) {
-            return ErrorValidacion.NO_ES_NUMERO;
+            return NO_ES_NUMERO;
         }
 
-        return ErrorValidacion.OK;
+        return OK;
     }
 
     /**
@@ -87,18 +89,18 @@ public class Producto implements Serializable, Comparable<Producto> {
      */
     public static ErrorValidacion validarCodigo(String codigo) {
         if (codigo == null)
-            return ErrorValidacion.CAMPO_VACIO;
+            return CAMPO_VACIO;
         if (codigo.isEmpty())
-            return ErrorValidacion.CAMPO_VACIO;
+            return CAMPO_VACIO;
 
         try {
             if (Integer.parseInt(codigo) <= 0)
-                return ErrorValidacion.VALOR_NO_POSITIVO;
+                return VALOR_NO_POSITIVO;
         } catch (NumberFormatException e) {
-            return ErrorValidacion.NO_ES_NUMERO;
+            return NO_ES_NUMERO;
         }
 
-        return ErrorValidacion.OK;
+        return OK;
     }
 
     /**
@@ -108,9 +110,9 @@ public class Producto implements Serializable, Comparable<Producto> {
      */
     public static ErrorValidacion validarDescripcion(String descripcion) {
         if (descripcion == null)
-            return ErrorValidacion.CAMPO_VACIO;
+            return CAMPO_VACIO;
         if (descripcion.isEmpty())
-            return ErrorValidacion.CAMPO_VACIO;
-        return ErrorValidacion.OK;
+            return CAMPO_VACIO;
+        return OK;
     }
 }
