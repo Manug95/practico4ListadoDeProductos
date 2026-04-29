@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Practico4ListadoDeProductos</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_transform">Transform</string>
+    <string name="menu_reflow">Reflow</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="menu_settings">Settings</string>
+
+    <string name="lorem_ipsum_title">Lorem Ipsum"</string>
+    <string name="lorem_ipsum">Lorem Ipsum is simply placeholder text of the printing and
+        typesetting industry. Lorem Ipsum has been the industry\'s standard placeholder text ever
+        since the 1500s, when an unknown printer took a galley of type and scrambled it to make a
+        type specimen book"
+    </string>
+    <string name="fab_content_description">Botón para ir a cargar un nuevo producto</string>
+    <string name="image_view_item_transform_content_description">Represents an image view in the
+        item
+    </string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_listar">Listar</string>
+    <string name="menu_cargar">Cargar</string>
+    <string name="menu_salir">Salir</string>
+    <string name="menu_modificar">Modificar</string>
+    <string name="tv_codigo">Código: </string>
+    <string name="tv_precio">Precio: </string>
+    <string name="tv_descripcion">Descripción: </string>
+    <string name="hint_et_codigo">El código del producto</string>
+    <string name="hint_et_descripcion">La descripción del producto</string>
+    <string name="hint_et_precio">El precio del producto</string>
+    <string name="txt_btn_cargar">Cargar</string>
+    <string name="tv_titulo_cargar">Cargar Nuevo Producto</string>
+    <string name="tv_titulo_modificar">Modificar Producto</string>
+
+
+    <string name="pregunta_dialog_salir">¿Seguro que querés salir?</string>
+    <string name="titulo_dialog_salir">Salir</string>
+    <string name="dialog_si">Sí</string>
+    <string name="dialog_no">No</string>
+    <string name="tv_codigo_modificar">Ingrese el código del producto a modificar</string>
+    <string name="buscar_el_producto">Buscar el Producto</string>
+    <string name="txt_btn_modificar">Modificar</string>
+    <string name="txt_btn_buscar">Buscar</string>
+
+    <string name="cargado_con_exito">Producto cargado con éxito</string>
+    <string name="err_val_codigo_existente">El código ya existe</string>
+    <string name="err_val_codigo_campo_vacio">El código no puede estar vacío</string>
+    <string name="err_val_codigo_no_positivo">El código debe ser positivo</string>
+    <string name="err_val_precio_negativo">El precio no puede ser negativo</string>
+    <string name="err_val_precio_no_es_numero">El precio debe ser un número</string>
+    <string name="err_val_precio_campo_vacio">El precio no puede estar vacío</string>
+    <string name="err_val_descripcion_campo_vacio">La descripción no puede estar vacía</string>
+    <string name="err_val_producto_existente">El producto ya existe</string>
+</resources>
