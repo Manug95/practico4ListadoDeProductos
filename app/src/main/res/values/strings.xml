@@ -32,9 +32,9 @@
     <string name="tv_codigo">Código: </string>
     <string name="tv_precio">Precio: </string>
     <string name="tv_descripcion">Descripción: </string>
-    <string name="hint_et_codigo">El código del producto</string>
-    <string name="hint_et_descripcion">La descripción del producto</string>
-    <string name="hint_et_precio">El precio del producto</string>
+    <string name="hint_et_codigo">ej: 15</string>
+    <string name="hint_et_descripcion">Item</string>
+    <string name="hint_et_precio">$ 123.45</string>
     <string name="txt_btn_cargar">Cargar</string>
     <string name="tv_titulo_cargar">Cargar Nuevo Producto</string>
     <string name="tv_titulo_modificar">Modificar Producto</string>
