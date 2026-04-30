@@ -58,7 +58,7 @@ public class Producto implements Serializable, Comparable<Producto> {
 
     @Override
     public int compareTo(Producto o) {
-        return this.descripcion.compareToIgnoreCase(o.descripcion);
+        return this.codigo.compareTo(o.codigo);
     }
 
     /**
