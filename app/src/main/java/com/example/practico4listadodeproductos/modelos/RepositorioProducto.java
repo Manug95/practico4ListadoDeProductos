@@ -1,14 +1,14 @@
 package com.example.practico4listadodeproductos.modelos;
 
 import java.util.ArrayList;
-import java.util.TreeSet;
+import java.util.HashSet;
 
 public final class RepositorioProducto {
-    private final TreeSet<Producto> productos;
+    private final HashSet<Producto> productos;
     private static RepositorioProducto instancia;
 
     private RepositorioProducto() {
-        productos = new TreeSet<>();
+        productos = new HashSet<>();
 
         productos.add(new Producto("2", 200.0, "Bananas"));
         productos.add(new Producto("1", 100.0, "Yerba"));
